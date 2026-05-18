@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "385028255857",
+    "project_id": "interntest-b3084",
+    "storage_bucket": "interntest-b3084.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:385028255857:android:1f3afbbf152db8f2da6bd0",
+        "android_client_info": {
+          "package_name": "com.example.inter_tes"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "385028255857-4b1hrfih33sj5lbo87cqs9q3dopiilfg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbIbKQBq-lLSFH18jgFAWyaeLq--6qR8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "385028255857-4b1hrfih33sj5lbo87cqs9q3dopiilfg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
